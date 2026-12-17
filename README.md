@@ -21,7 +21,7 @@ A credit-bearing China–Japan co-taught workshop in intelligent robotics. Chine
 ## Repository structure
 
 | Folder | Contents |
-|---|---|---|
+|---|---|
 | `01-exhibits` | Classroom and joint-session photos, robot exhibit photos, competition arena diagrams, 3D-printed chassis photos, one debugging video and one debugging photo |
 | `02-reports` | Joint teaching cases, lecture slides, student presentation report, student award certificates | 
 | `03-others` | Demonstration video, university news release (web archive and PDF), Japanese partner's announcement (web archive and PDF) | 
@@ -77,7 +77,7 @@ Independent third-party records: the university's official news release on the l
 ## 目录结构
 
 | 目录 | 内容 |
-|---|---|---|
+|---|---|
 | `01-exhibits` | 课堂与联合授课现场照片、机器人实物展示照片、竞赛场地示意图、3D 打印底盘照片、调试视频与调试照片 |
 | `02-reports` | 联合教学案例、授课课件、学生演讲报告、学生获奖证书 | 
 | `03-others` | 演示视频、校方新闻稿（网页存档与 PDF）、日方合作院校报道（网页存档与 PDF） |
